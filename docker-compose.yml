@@ -1,0 +1,17 @@
+services:
+  presencex_db:
+    image: pgvector/pgvector:pg16 # Official PostgreSQL 16 image with pgvector extension
+    container_name: presencex_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: presencex
+      POSTGRES_PASSWORD: presencex_secret
+      POSTGRES_DB: presencex
+    ports:
+      - "5555:5432" # 5555 on host → 5432 inside container
+    volumes:
+      - presencex_pgdata:/var/lib/postgresql/data # Persistent data volume
+
+volumes:
+  presencex_pgdata:
+    driver: local

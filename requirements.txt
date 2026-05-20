@@ -1,0 +1,22 @@
+# Core ML & Vision
+deepface==0.0.93
+tf-keras
+opencv-python>=4.8.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+scipy>=1.10.0
+
+# Data Manipulation
+pandas>=2.0.0
+
+# UI
+streamlit>=1.30.0
+
+# Database — PostgreSQL with pgvector
+psycopg2-binary>=2.9.0
+
+# Kaggle integrations
+kagglehub
+tqdm
+matplotlib
+ipykernel
